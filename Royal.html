@@ -1,0 +1,340 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Cricketers Bangarpet</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Anton&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to right, #06161e, #112f3b);
+      color: #f0fdf4;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      animation: fadeInDown 1.2s ease;
+    }
+
+     header h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: 3rem;
+  background: linear-gradient(to right, #00ff90, #00e0ff, #338aff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+  animation: fadeInDown 1.2s ease;
+}
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: #f9f9f9;
+      animation: fadeIn 2s ease;
+    }
+
+ '
+ '
+
+    section {
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    section p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px auto;
+      max-width: 800px;
+      color: #f2fffb;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    iframe {
+      border-radius: 15px;
+      border: 3px solid #00ff90;
+      margin: 20px 0;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      animation: fadeInUp 2s ease;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #33ffcc;
+      margin-top: 40px;
+      animation: bounceIn 1.4s ease;
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 600px;
+      margin: 30px auto;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(6px);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      text-align: left;
+      font-weight: bold;
+      color: #c3fff0;
+    }
+
+    input, select, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      background: #ffffff20;
+      color: #fff;
+      outline: none;
+      transition: all 0.3s ease-in-out;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      background-color: #2ee59d33;
+      transform: scale(1.02);
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #ccc;
+    }
+
+    input[type="submit"] {
+      background-color: #00ff90;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #00e67f;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.95rem;
+      color: #dddddd;
+      border-top: 1px solid #2b806a;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes zoomIn {
+      from {
+        transform: scale(0.8);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes bounceIn {
+      0% {transform: scale(0.9);}
+      50% {transform: scale(1.05);}
+      100% {transform: scale(1);}
+    }
+
+    @media screen and (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      iframe {
+        width: 90%;
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+   <audio id="bgMusic" autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+    
+
+  <header>
+    <h1>🏏 ROYAL CRICKETERS BANGARPET<sup>®</sup></h1>
+    <p>Welcome to the official website of our cricket family.</p>
+  </header>
+    <center>
+  <img src="Screenshot 2025-08-02 145318.png" alt="Team Logo"></center>
+ 
+
+  <section>
+    <p>
+      Hello Guys! This is the official web page of <strong>Royal Cricketers Bangarpet<sup>®</sup></strong>.<br> Royal Cricketers Bangarpet<sup>®</sup> is more than just a cricket team — it’s a family built on passion, friendship, and sportsmanship. Formed by a group of dedicated cricket enthusiasts, our team has grown to become a symbol of unity and excellence in Bangarpet. We believe in nurturing raw talent, cherishing old memories, and creating unforgettable moments both on and off the field.
+
+Whether it's early morning practice sessions at our local nets or exciting tournaments across the district, the energy and bond among our players remain unmatched. With every match we play, we aim to inspire young talents and keep the spirit of cricket alive in our community.
+
+Our website is a heartfelt tribute to the journey we've had so far — filled with pictures, memories, and milestones. It's also a platform for newcomers to join our cricketing brotherhood and be part of our legacy.
+
+<br><br>
+      <b>NOTE:</b> This website showcases unforgettable memories of our cricket journey. Want to be part of the squad? Scroll down to register now!
+    </p>
+    <section class="contact">
+    <h2>📞 Contact Us</h2>
+    <p><strong>Phone:<br></strong> <a href="tel:9880759285">9880759285</a></p>
+    <p><strong>🏏 Nets Location:<br></strong> 
+        <a href=" https://maps.app.goo.gl/McirFVAirXPQ1CEm7" target="_blank">
+            View on Google Maps 
+        </a>
+    </p>
+</section>
+
+
+    <h2>🎞️ Our Memories</h2><br><hr>
+    <center> 
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/-0q7NtlcRa0?si=Hfn4IDPtZzew0vR9"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen></iframe>
+      <br><br><hr>
+       <div style="transform: rotate(-90deg); transform-origin: center; width: 582px; height: 320px; overflow: hidden;">
+  <iframe
+    width="300"
+    height="320"
+    src="https://www.youtube.com/embed/pMfoYAhA_9E"
+    title="Royal cup bangarppet"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
+
+      <br><hr>
+     <img width="560"  src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1689424312239_oEUwAASfGDak.jpg" alt="pics">
+      <br><hr>
+      <img width="560" src="  https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1661169942707_86aglzbxpOT6.jpg" alt="pics">
+    
+         <img width="560"    src="https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1661169906260_DjZpKbtxcXTc.jpg  " alt="pics">
+        <br><hr>
+         <img width="560"  src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1737905484112_VloEDle3JYPh.jpg" alt="pics">
+        <br><hr>
+         <img width="560"   src="https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1571031739034_JTJ69jkHBqQ6.jpg " alt="pics">
+         <br><hr>
+         <img width="560"    src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1627193483120_xbqESRxXfAdC.jpg" alt="pics">
+         <br><hr>
+         <img width="560"    src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1566225602414_3Hd01KNecDAj.jpg" alt="pics">
+        <br><hr>
+         <img width="560"    src="https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1566225637703_wV2d6FnlgNL9.jpg " alt="pics">
+         <br><hr>
+         <img width="560"    src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1566225676609_FLup1IKOQMgP.jpg " alt="pics">
+         <br><hr>
+         <img width="560"    src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1597570324816_av887WmZrvBv.jpg" alt="pics">
+         <br><hr>
+         <img width="560"  src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1566225590512_SEhefehKgsaE.jpg  " alt="pics">
+          <br><hr>
+         <img width="560"   src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1600589201404_KIsSodKR8EvT.jpg " alt="pics">
+         <br><hr>
+         <img width="560"   src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1600589125025_UZsdWwIkj7TJ.jpg " alt="pics">
+         <br><hr>
+         <img width="560"    src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1567324581699_dJRqK0G6k5iz.jpg " alt="pics">
+         <br><hr>
+         <img width="560"  src=" https://cricheroes-media-mumbai.s3.ap-south-1.amazonaws.com/match_media/1632647315103_EzUNf9bBO0fv.jpg?width=1920&quality=75&format=auto " alt="pics">
+
+        </center>
+        </section>
+         
+
+
+  <section class="form-container">
+    <h2>📋 Enroll in Our Cricket Academy</h2>
+    <form action="#" method="post">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" placeholder="Enter your age" min="8" max="60" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+
+      <label for="role">Preferred Role</label>
+      <select id="role" name="role" required>
+        <option value="">-- Select Role --</option>
+        <option value="batsman">Batsman</option>
+        <option value="bowler">Bowler</option>
+        <option value="allrounder">All-Rounder</option>
+        <option value="keeper">Wicket Keeper</option>
+      </select>
+
+      <label for="message">Why do you want to join?</label>
+      <textarea id="message" name="message" rows="4" placeholder="Tell us about your passion for cricket..." required></textarea>
+
+      <input type="submit" value="Join the Team 🏏">
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 Royal Cricketers Bangarpet<sup>®</sup> | All rights reserved.
+  </footer>
+<script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+</html>
